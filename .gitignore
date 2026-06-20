@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# YOLO training outputs
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Dataset
+dataset/
+
+# Output files
+output/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
